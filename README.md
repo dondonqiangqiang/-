@@ -5,7 +5,7 @@
 ## 下载
 
 - 最新发布页：<https://github.com/dondonqiangqiang/-/releases/latest>
-- Windows 完整包：[一起来稿事-Windows版-2.7.0.zip](https://github.com/dondonqiangqiang/-/releases/download/v2.7.0/%E4%B8%80%E8%B5%B7%E6%9D%A5%E7%A8%BF%E4%BA%8B-Windows%E7%89%88-2.7.0.zip)
+- Windows 完整包：[yiqilaigaoshi-Windows-2.7.0.zip](https://github.com/dondonqiangqiang/-/releases/download/v2.7.0/yiqilaigaoshi-Windows-2.7.0.zip)
 - Android APK：[app-android-2.7.0.apk](https://github.com/dondonqiangqiang/-/releases/download/v2.7.0/app-android-2.7.0.apk)
 
 Windows 版解压后双击 `ArtistDesk.exe` 即可。Android 版支持 Android 8.1 及以上，覆盖安装会保留应用数据。
