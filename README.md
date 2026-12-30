@@ -1,0 +1,28 @@
+# 一起来稿事
+
+一个给插画师 / 接稿画师用的本地委托管理工具：委托看板、委托人、平台账本、收款与退款、截稿日历都放在一个窗口里。数据只保存在本机，不需要登录。
+
+## 下载
+
+- 最新发布页：<https://github.com/dondonqiangqiang/-/releases/latest>
+- Windows 完整包：[一起来稿事-Windows版-2.7.0.zip](https://github.com/dondonqiangqiang/-/releases/download/v2.7.0/%E4%B8%80%E8%B5%B7%E6%9D%A5%E7%A8%BF%E4%BA%8B-Windows%E7%89%88-2.7.0.zip)
+- Android APK：[app-android-2.7.0.apk](https://github.com/dondonqiangqiang/-/releases/download/v2.7.0/app-android-2.7.0.apk)
+
+Windows 版解压后双击 `ArtistDesk.exe` 即可。Android 版支持 Android 8.1 及以上，覆盖安装会保留应用数据。
+
+## 应用内更新
+
+- **Windows**：设置 → 更新 → 检查更新 → 下载并更新。程序会读取 `latest.json`，下载并校验 `app.asar`，备份旧文件后替换并自动重启；不会改动 `data` 文件夹。
+- **Android**：设置 → 更新 → 检查更新 → 下载并更新。程序会校验 APK 的 SHA-256，然后打开系统安装确认；按提示覆盖安装即可，数据保留。
+- 版本清单：<https://github.com/dondonqiangqiang/-/releases/latest/download/latest.json>
+
+## 数据与隐私
+
+委托数据保存在本机。Windows 版位于程序目录下的 `data` 文件夹，Android 版位于应用私有目录。仓库和 Release 不包含任何真实委托数据、备份或签名密钥。
+
+## 联系与反馈
+
+- 小红书：东东锵锵 · <https://xhslink.com/o/866Kg4MBdpj>
+- 改进反馈 QQ：2742190897
+
+当前处于内测阶段，欢迎帮忙试用和反馈。
