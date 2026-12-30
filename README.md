@@ -2,17 +2,24 @@
 
 一个给插画师 / 接稿画师用的本地委托管理工具：委托看板、委托人、平台账本、收款与退款、截稿日历都放在一个窗口里。数据只保存在本机，不需要登录。
 
+## 2.7.1 更新
+
+- **日历可查看已完成订单**：订单确认归档后，仍保留在它的截稿日，以绿色「完成 N」显示，不再混入待截止的「截止 N」。
+- 点开任意日期，右侧新增「当日已完成订单」列表，可查看订单、委托人、平台、完成时间和报价；点开仍是完整详情。
+- 日历月份标题旁新增「本月完成 N 笔」，按确认归档日期统计每月完成数量；跨月完成的订单计入实际完成的月份。
+- 手机端日历同步支持：日期格下方以绿色方块点标记当天截稿且已有完成的订单，月份标题显示本月完成数量。
+
 ## 下载
 
 - 最新发布页：<https://github.com/dondonqiangqiang/-/releases/latest>
-- Windows 完整包：[yiqilaigaoshi-Windows-2.7.0.zip](https://github.com/dondonqiangqiang/-/releases/download/v2.7.0/yiqilaigaoshi-Windows-2.7.0.zip)
-- Android APK：[app-android-2.7.0.apk](https://github.com/dondonqiangqiang/-/releases/download/v2.7.0/app-android-2.7.0.apk)
+- Windows 完整包：[yiqilaigaoshi-Windows-2.7.1.zip](https://github.com/dondonqiangqiang/-/releases/download/v2.7.1/yiqilaigaoshi-Windows-2.7.1.zip)
+- Android APK：[app-android-2.7.1.apk](https://github.com/dondonqiangqiang/-/releases/download/v2.7.1/app-android-2.7.1.apk)
 
 Windows 版解压后双击 `ArtistDesk.exe` 即可。Android 版支持 Android 8.1 及以上，覆盖安装会保留应用数据。
 
 ## 应用内更新
 
-- **Windows**：设置 → 更新 → 检查更新 → 下载并更新。程序会读取 `latest.json`，下载并校验 `app.asar`，备份旧文件后替换并自动重启；不会改动 `data` 文件夹。
+- **Windows**：设置 → 更新 → 检查更新 → 下载并更新。程序会读取 `latest.json`，下载并校验 `app.asar`，备份旧文件后替换并自动重启；不会改动 `data` 文件夹。已安装的 2.7.0 会直接检查到 2.7.1。
 - **Android**：设置 → 更新 → 检查更新 → 下载并更新。程序会校验 APK 的 SHA-256，然后打开系统安装确认；按提示覆盖安装即可，数据保留。
 - 版本清单：<https://github.com/dondonqiangqiang/-/releases/latest/download/latest.json>
 
